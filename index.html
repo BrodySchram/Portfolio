@@ -281,11 +281,15 @@ There is also free sample data sets to engage with. Once your data is uploaded c
                 </button>
                 <div id="portfolio5-drawer" class="portfolio-five-content" style="display: none;">
                     <div class="intro-box">
-                        Current vs. projected monthly profit, based on $150 additional daily sales and $1,400 monthly event revenue.
+                        Monthly and annual profit projections for different sales scenarios.
                     </div>
                     <div class="chart-block">
                         <h3>Current vs. Projected Monthly Profit</h3>
                         <div id="chart8" class="chart-container"></div>
+                    </div>
+                    <div class="chart-block">
+                        <h3>Annual Profit Under Different Sales Scenarios</h3>
+                        <div id="chart9" class="chart-container"></div>
                     </div>
                 </div>
             </li>
@@ -462,31 +466,10 @@ There is also free sample data sets to engage with. Once your data is uploaded c
               "type": "nominal",
               "title": null,
               "scale": {
-                "domain": [
-                  "College",
-                  "Private sector",
-                  "Federal government",
-                  "Military",
-                  "Public service or politics",
-                  "Candidate for federal office"
-                ],
-                "range": [
-                  "#e3fcfc",
-                  "#c2f1f2",
-                  "#a6e2e3",
-                  "#68b1b3",
-                  "#38888a",
-                  "#185152"
-                ]
+                "domain": ["College", "Private sector", "Federal government", "Military", "Public service or politics", "Candidate for federal office"],
+                "range": ["#e3fcfc", "#c2f1f2", "#a6e2e3", "#68b1b3", "#38888a", "#185152"]
               },
-              "legend": {
-                "orient": "top",
-                "columns": 3,
-                "labelFontSize": 11,
-                "symbolType": "square",
-                "symbolSize": 400,
-                "offset": 20
-              }
+              "legend": {"orient": "top", "columns": 3, "labelFontSize": 11, "symbolType": "square", "symbolSize": 400, "offset": 20}
             },
             "tooltip": [
               {"field": "candidate", "title": "Candidate"},
@@ -495,13 +478,7 @@ There is also free sample data sets to engage with. Once your data is uploaded c
               {"field": "end", "title": "To Age"}
             ]
           },
-          "layer": [{
-            "mark": {
-              "type": "bar",
-              "stroke": "white",
-              "strokeWidth": 1.5
-            }
-          }],
+          "layer": [{"mark": {"type": "bar", "stroke": "white", "strokeWidth": 1.5}}],
           "config": {"view": {"stroke": null}}
         };
 
@@ -514,16 +491,8 @@ There is also free sample data sets to engage with. Once your data is uploaded c
           "mark": {"type": "bar", "color": "#4C9F70"},
           "encoding": {
             "x": {"field": "Response", "type": "nominal", "axis": {"title": "Opinion"}},
-            "y": {
-              "field": "Percentage",
-              "type": "quantitative",
-              "scale": {"domain": [50, 60], "zero": false},
-              "axis": {"title": "Percentage (%)", "tickCount": 6}
-            },
-            "tooltip": [
-              {"field": "Response"},
-              {"field": "Percentage", "type": "quantitative"}
-            ]
+            "y": {"field": "Percentage", "type": "quantitative", "scale": {"domain": [50, 60], "zero": false}, "axis": {"title": "Percentage (%)", "tickCount": 6}},
+            "tooltip": [{"field": "Response"}, {"field": "Percentage", "type": "quantitative"}]
           }
         };
 
@@ -536,42 +505,23 @@ There is also free sample data sets to engage with. Once your data is uploaded c
           "mark": {"type": "bar", "color": "#D9534F"},
           "encoding": {
             "x": {"field": "Response", "type": "nominal", "axis": {"title": "Opinion"}},
-            "y": {
-              "field": "Percentage",
-              "type": "quantitative",
-              "scale": {"domain": [0, 45]},
-              "axis": {"title": "Percentage (%)", "tickCount": 6}
-            },
-            "tooltip": [
-              {"field": "Response"},
-              {"field": "Percentage", "type": "quantitative"}
-            ]
+            "y": {"field": "Percentage", "type": "quantitative", "scale": {"domain": [0, 45]}, "axis": {"title": "Percentage (%)", "tickCount": 6}},
+            "tooltip": [{"field": "Response"}, {"field": "Percentage", "type": "quantitative"}]
           }
         };
 
         const monthlyProfitData = [
-            {"month":"Jan","type":"Current","profit":868},
-            {"month":"Jan","type":"Projected","profit":6918},
-            {"month":"Feb","type":"Current","profit":-1532},
-            {"month":"Feb","type":"Projected","profit":4068},
-            {"month":"Mar","type":"Current","profit":-532},
-            {"month":"Mar","type":"Projected","profit":5518},
-            {"month":"Apr","type":"Current","profit":1468},
-            {"month":"Apr","type":"Projected","profit":7368},
-            {"month":"May","type":"Current","profit":-882},
-            {"month":"May","type":"Projected","profit":5168},
-            {"month":"Jun","type":"Current","profit":418},
-            {"month":"Jun","type":"Projected","profit":6318},
-            {"month":"Jul","type":"Current","profit":2468},
-            {"month":"Jul","type":"Projected","profit":8518},
-            {"month":"Aug","type":"Current","profit":5468},
-            {"month":"Aug","type":"Projected","profit":11518},
-            {"month":"Sep","type":"Current","profit":3468},
-            {"month":"Sep","type":"Projected","profit":9368},
-            {"month":"Oct","type":"Current","profit":-1282},
-            {"month":"Oct","type":"Projected","profit":4768},
-            {"month":"Nov","type":"Current","profit":768},
-            {"month":"Nov","type":"Projected","profit":6668},
+            {"month":"Jan","type":"Current","profit":868}, {"month":"Jan","type":"Projected","profit":6918},
+            {"month":"Feb","type":"Current","profit":-1532}, {"month":"Feb","type":"Projected","profit":4068},
+            {"month":"Mar","type":"Current","profit":-532}, {"month":"Mar","type":"Projected","profit":5518},
+            {"month":"Apr","type":"Current","profit":1468}, {"month":"Apr","type":"Projected","profit":7368},
+            {"month":"May","type":"Current","profit":-882}, {"month":"May","type":"Projected","profit":5168},
+            {"month":"Jun","type":"Current","profit":418}, {"month":"Jun","type":"Projected","profit":6318},
+            {"month":"Jul","type":"Current","profit":2468}, {"month":"Jul","type":"Projected","profit":8518},
+            {"month":"Aug","type":"Current","profit":5468}, {"month":"Aug","type":"Projected","profit":11518},
+            {"month":"Sep","type":"Current","profit":3468}, {"month":"Sep","type":"Projected","profit":9368},
+            {"month":"Oct","type":"Current","profit":-1282}, {"month":"Oct","type":"Projected","profit":4768},
+            {"month":"Nov","type":"Current","profit":768}, {"month":"Nov","type":"Projected","profit":6668},
             {"month":"Dec","type":"Projected","profit":6050}
         ];
 
@@ -582,41 +532,40 @@ There is also free sample data sets to engage with. Once your data is uploaded c
             "subtitle": "Based on $150 additional daily sales and $1,400 monthly event revenue"
           },
           "data": {"values": monthlyProfitData},
-          "mark": {
-            "type": "bar",
-            "cornerRadiusTopLeft": 4,
-            "cornerRadiusTopRight": 4
-          },
+          "mark": {"type": "bar", "cornerRadiusTopLeft": 4, "cornerRadiusTopRight": 4},
           "encoding": {
-            "x": {
-              "field": "month",
-              "type": "ordinal",
-              "sort": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
-              "title": "Month"
-            },
+            "x": {"field": "month", "type": "ordinal", "sort": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], "title": "Month"},
             "xOffset": {"field": "type"},
-            "y": {
-              "field": "profit",
-              "type": "quantitative",
-              "title": "Profit / Loss ($)",
-              "axis": {"format": "$,.0f"}
-            },
-            "color": {
-              "field": "type",
-              "type": "nominal",
-              "scale": {
-                "domain": ["Current","Projected"],
-                "range": ["#64748b","#20a675"]
-              },
-              "title": "Scenario"
-            },
-            "tooltip": [
-              {"field":"month","title":"Month"},
-              {"field":"type","title":"Scenario"},
-              {"field":"profit","title":"Profit","format":"$,.2f"}
-            ]
+            "y": {"field": "profit", "type": "quantitative", "title": "Profit / Loss ($)", "axis": {"format": "$,.0f"}},
+            "color": {"field": "type", "type": "nominal", "scale": {"domain": ["Current","Projected"], "range": ["#64748b","#20a675"]}, "title": "Scenario"},
+            "tooltip": [{"field":"month","title":"Month"}, {"field":"type","title":"Scenario"}, {"field":"profit","title":"Profit","format":"$,.2f"}]
           },
           "width": 650,
+          "height": 350
+        };
+
+        const annualProfitData = [
+            {"scenario":"Current","profit":10698},
+            {"scenario":"+$50 / day","profit":45748},
+            {"scenario":"+$100 / day","profit":63998},
+            {"scenario":"+$150 / day","profit":82248}
+        ];
+
+        const spec9 = {
+          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+          "title": {
+            "text": "Annual Profit Under Different Sales Scenarios",
+            "subtitle": "Comparing possible improvements in daily sales"
+          },
+          "data": {"values": annualProfitData},
+          "mark": {"type": "bar", "cornerRadiusTopLeft": 6, "cornerRadiusTopRight": 6},
+          "encoding": {
+            "x": {"field": "scenario", "type": "ordinal", "title": "Daily Sales Improvement", "axis": {"labelAngle": 0}},
+            "y": {"field": "profit", "type": "quantitative", "title": "Projected Annual Profit ($)", "axis": {"format": "$,.0f"}},
+            "color": {"field": "scenario", "type": "nominal", "scale": {"domain": ["Current","+$50 / day","+$100 / day","+$150 / day"], "range": ["#64748b","#93c5fd","#3b82f6","#20a675"]}, "legend": null},
+            "tooltip": [{"field":"scenario","title":"Scenario"}, {"field":"profit","title":"Annual Profit","format":"$,.2f"}]
+          },
+          "width": 600,
           "height": 350
         };
 
@@ -629,6 +578,7 @@ There is also free sample data sets to engage with. Once your data is uploaded c
           vegaEmbed('#chart6', spec6, {"actions": false});
           vegaEmbed('#chart7', spec7, {"actions": false});
           vegaEmbed('#chart8', spec8, {"actions": false});
+          vegaEmbed('#chart9', spec9, {"actions": false});
         }
 
         renderCharts();
