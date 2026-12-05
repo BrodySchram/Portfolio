@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,27 +12,10 @@
         h1 { color: #111; }
         .assignment-list { margin-top: 20px; padding-left: 0; list-style-type: none; }
         .assignment-item { margin-bottom: 20px; border-radius: 5px; overflow: hidden; background: #99c3d1; }
-        .assignment-toggle-btn {
-            width: 100%;
-            text-align: left;
-            background: #99c3d1;
-            border: none;
-            padding: 15px;
-            font-size: 1.15em;
-            font-weight: bold;
-            color: #000000;
-            cursor: pointer;
-            display: block;
-            outline: none;
-        }
+        .assignment-toggle-btn { width: 100%; text-align: left; background: #99c3d1; border: none; padding: 15px; font-size: 1.15em; font-weight: bold; color: #000000; cursor: pointer; display: block; outline: none; }
         .assignment-toggle-btn:hover { background: #88b2c0; text-decoration: underline; }
         .assignment-subtitle { font-size: 0.75em; font-weight: normal; display: block; margin-top: 3px; color: #333; }
-        .portfolio-one-content, .portfolio-two-content, .portfolio-three-content, .portfolio-four-content, .portfolio-five-content {
-            background: #ffffff;
-            padding: 25px;
-            border-top: none;
-            color: #333333;
-        }
+        .portfolio-one-content, .portfolio-two-content, .portfolio-three-content, .portfolio-four-content, .portfolio-five-content { background: #ffffff; padding: 25px; border-top: none; color: #333333; }
         .chart-block { margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px dashed #ccc; }
         .chart-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
         .chart-container { width: 100%; overflow-x: auto; margin: 15px 0; display: flex; justify-content: center; }
@@ -42,592 +24,130 @@
         .comparison-item img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 0 auto; }
         .description { font-size: 0.9em; line-height: 1.5; color: #444; }
         .disabled-item { padding: 15px; background: #99c3d1; margin-bottom: 20px; border-radius: 5px; font-weight: bold; opacity: 0.7; }
-        .intro-box {
-            background: #eef8fb;
-            padding: 14px 16px;
-            margin: 14px 0 20px;
-            border-radius: 4px;
-            color: #1e2d33;
-        }
-        .penguin-hero {
-            display: block;
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto 20px auto;
-            border-radius: 8px;
-            background: #eef8fb;
-            border: 1px solid #d4ebf5;
-        }
-        .portfolio2-row {
-            display: flex;
-            gap: 24px;
-            align-items: flex-start;
-        }
-        .portfolio2-card {
-            flex: 1;
-            min-width: 0;
-        }
-        .portfolio2-card h3 {
-            margin-top: 0;
-        }
-        .portfolio2-card .comparison-item {
-            margin-bottom: 0;
-        }
-        .portfolio2-card .chart-container {
-            margin: 0;
-        }.project-note {
-    background: #f5f9fa;
-    border-left: 4px solid #20a675;
-    padding: 14px 16px;
-    margin: 15px auto 25px;
-    max-width: 850px;
-    color: #333;
-}
-
-.project-summary {
-    background: #eef8fb;
-    border: 1px solid #d4ebf5;
-    border-radius: 8px;
-    padding: 24px;
-    margin-top: 30px;
-    font-size: 1.1em;
-    color: #1e2d33;
-}
+        .intro-box { background: #eef8fb; padding: 14px 16px; margin: 14px 0 20px; border-radius: 4px; color: #1e2d33; }
+        .penguin-hero { display: block; width: 100%; max-width: 900px; margin: 0 auto 20px auto; border-radius: 8px; background: #eef8fb; border: 1px solid #d4ebf5; }
+        .portfolio2-row { display: flex; gap: 24px; align-items: flex-start; }
+        .portfolio2-card { flex: 1; min-width: 0; }
+        .portfolio2-card h3 { margin-top: 0; }
+        .portfolio2-card .comparison-item { margin-bottom: 0; }
+        .portfolio2-card .chart-container { margin: 0; }
+        .project-note { background: #f5f9fa; border-left: 4px solid #20a675; padding: 14px 16px; margin: 15px auto 25px; max-width: 850px; color: #333; }
+        .project-summary { background: #eef8fb; border: 1px solid #d4ebf5; border-radius: 8px; padding: 24px; margin-top: 30px; font-size: 1.1em; color: #1e2d33; }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Data Visualization Portfolio</h1>
         <p>Brody Schram</p>
-
         <h2>Portfolio Assignments</h2>
         <ul class="assignment-list">
             <li class="assignment-item">
-                <button class="assignment-toggle-btn" onclick="togglePortfolio(1)">
-                    Portfolio 1: Penguin Species Visualizations
-                    <span id="toggle-sub-1" class="assignment-subtitle">Click to expand ▼</span>
-                </button>
-
+                <button class="assignment-toggle-btn" onclick="togglePortfolio(1)">Portfolio 1: Penguin Species Visualizations<span id="toggle-sub-1" class="assignment-subtitle">Click to expand ▼</span></button>
                 <div id="portfolio1-drawer" class="portfolio-one-content" style="display: none;">
                     <img class="penguin-hero" src="assets/penguin-portfolio.svg" alt="Penguin species illustration">
-                    <div class="intro-box">
-                        <strong>About this portfolio:</strong> This section features 1 basic scatter plot and 3 systematic variations built from the exact same underlying penguin data.
-                    </div>
-
+                    <div class="intro-box"><strong>About this portfolio:</strong> This section features 1 basic scatter plot and 3 systematic variations built from the exact same underlying penguin data.</div>
                     <p class="description"><strong>What is a culmen?</strong> In penguin research, the culmen is the upper ridge of the bill. The lengthwise measurement from the base to the tip along the upper ridge is used to compare species and evaluate structural differences.</p>
-
-                    <div class="chart-block">
-                        <h3>Chart 1: Scatter Plot</h3>
-                        <div id="chart1" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> This plot showcases the relationship between culmen length and depth across different penguin species. Each point represents an individual penguin, and species are separated by color to reveal group clustering.</p>
-                    </div>
-
-                    <div class="chart-block">
-                        <h3>Variation 1: Smaller &amp; Separate Scatter Plots</h3>
-                        <div id="chart2" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> This variation uses small graphs moving each species into its own panel while preserving a similar scale structure for each species. This makes direct comparisons easier without overcrowding the plot.</p>
-                    </div>
-
-                    <div class="chart-block">
-                        <h3>Variation 2: Swapped Dimensions &amp; Color Encoding</h3>
-                        <div id="chart3" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> The numeric x-axis is swapped out for the categorical species feature, while culmen length is encoded by color. This arrangement highlights distributional differences across species in a compact view.</p>
-                    </div>
-
-                    <div class="chart-block">
-                        <h3>Variation 3: Bar Chart Aggregation</h3>
-                        <div id="chart4" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> This bar chart shows the average culmen depth for each penguin species. The bar mark makes direct comparisons easy and highlights how species differ in the average value.</p>
-                    </div>
+                    <div class="chart-block"><h3>Chart 1: Scatter Plot</h3><div id="chart1" class="chart-container"></div><p class="description"><strong>Description:</strong> This plot showcases the relationship between culmen length and depth across different penguin species. Each point represents an individual penguin, and species are separated by color to reveal group clustering.</p></div>
+                    <div class="chart-block"><h3>Variation 1: Smaller &amp; Separate Scatter Plots</h3><div id="chart2" class="chart-container"></div><p class="description"><strong>Description:</strong> This variation uses small graphs moving each species into its own panel while preserving a similar scale structure for each species. This makes direct comparisons easier without overcrowding the plot.</p></div>
+                    <div class="chart-block"><h3>Variation 2: Swapped Dimensions &amp; Color Encoding</h3><div id="chart3" class="chart-container"></div><p class="description"><strong>Description:</strong> The numeric x-axis is swapped out for the categorical species feature, while culmen length is encoded by color. This arrangement highlights distributional differences across species in a compact view.</p></div>
+                    <div class="chart-block"><h3>Variation 3: Bar Chart Aggregation</h3><div id="chart4" class="chart-container"></div><p class="description"><strong>Description:</strong> This bar chart shows the average culmen depth for each penguin species. The bar mark makes direct comparisons easy and highlights how species differ in the average value.</p></div>
                 </div>
             </li>
-
             <li class="assignment-item">
-                <button class="assignment-toggle-btn" onclick="togglePortfolio(2)">
-                    Portfolio 2: Career Timeline Comparison
-                    <span id="toggle-sub-2" class="assignment-subtitle">Click to expand ▼</span>
-                </button>
-
+                <button class="assignment-toggle-btn" onclick="togglePortfolio(2)">Portfolio 2: Career Timeline Comparison<span id="toggle-sub-2" class="assignment-subtitle">Click to expand ▼</span></button>
                 <div id="portfolio2-drawer" class="portfolio-two-content" style="display: none;">
                     <p class="description">Comparing the graphic made by The New York Times and my version. If the image does not load, use the article link here: <a href="https://www.nytimes.com/interactive/2024/08/06/us/elections/trump-vance-harris-walz-education-career.html" target="_blank" rel="noopener noreferrer">Original article</a>.</p>
-
                     <div class="chart-block portfolio2-row">
-                        <div class="portfolio2-card">
-                            <h3>Original Visualization</h3>
-                            <div class="comparison-item">
-                                <h4>Source: The New York Times (2024)</h4>
-                                <a href="https://www.nytimes.com/interactive/2024/08/06/us/elections/trump-vance-harris-walz-education-career.html" target="_blank" rel="noopener noreferrer">
-                                    <img src="assets/portfolio2-nyt-timeline.svg" alt="New York Times career timeline visualization">
-                                </a>
-                                <p class="description">The New York Times visualization showing the career progression of the 2024 presidential candidates.</p>
-                            </div>
-                        </div>
-
-                        <div class="portfolio2-card">
-                            <h3>Vega-Lite Recreation</h3>
-                            <div id="chart5" class="chart-container"></div>
-                            <p class="description"><strong>Recreation Process:</strong> I rebuilt this visualization in Vega-Lite to improve the original design and make the timeline easier to read.</p>
-                        </div>
+                        <div class="portfolio2-card"><h3>Original Visualization</h3><div class="comparison-item"><h4>Source: The New York Times (2024)</h4><a href="https://www.nytimes.com/interactive/2024/08/06/us/elections/trump-vance-harris-walz-education-career.html" target="_blank" rel="noopener noreferrer"><img src="assets/portfolio2-nyt-timeline.svg" alt="New York Times career timeline visualization"></a><p class="description">The New York Times visualization showing the career progression of the 2024 presidential candidates.</p></div></div>
+                        <div class="portfolio2-card"><h3>Vega-Lite Recreation</h3><div id="chart5" class="chart-container"></div><p class="description"><strong>Recreation Process:</strong> I rebuilt this visualization in Vega-Lite to improve the original design and make the timeline easier to read.</p></div>
                     </div>
-
-                    <div class="chart-block">
-                        <h3>Design Notes</h3>
-                        <p class="description"><strong>Design Decisions:</strong> The original visualization shows how the 2024 presidential candidates progressed through different stages of their careers. One issue with the original layout is that the timing is harder to compare visually across candidates because the categories are packed and each row has a different narrative arc. My recreation keeps the same chronological story but makes it easier to compare age ranges and sector transitions across all four candidates.</p>
-                    </div>
+                    <div class="chart-block"><h3>Design Notes</h3><p class="description"><strong>Design Decisions:</strong> The original visualization shows how the 2024 presidential candidates progressed through different stages of their careers. One issue with the original layout is that the timing is harder to compare visually across candidates because the categories are packed and each row has a different narrative arc. My recreation keeps the same chronological story but makes it easier to compare age ranges and sector transitions across all four candidates.</p></div>
                 </div>
             </li>
-
             <li class="assignment-item">
-                <button class="assignment-toggle-btn" onclick="togglePortfolio(3)">
-                    Portfolio 3: Pineapple on Pizza
-                    <span id="toggle-sub-3" class="assignment-subtitle">Click to expand ▼</span>
-                </button>
-
+                <button class="assignment-toggle-btn" onclick="togglePortfolio(3)">Portfolio 3: Pineapple on Pizza<span id="toggle-sub-3" class="assignment-subtitle">Click to expand ▼</span></button>
                 <div id="portfolio3-drawer" class="portfolio-three-content" style="display: none;">
-                    <div class="intro-box">
-                        </strong> A poll showing how people feel about pineapple on pizza.
-                    </div>
-
-                    <div class="chart-block">
-                        <h3>Chart 1: Overall Opinion</h3>
-                        <div id="chart6" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> This graph shows that the majority of the people polled like pinapple on pizza but because of the scale it looks like a large majority liked pineapple when in reality it was split very close.</p>
-                    </div>
-
-                    <div class="chart-block">
-                        <h3>Chart 2: Dislike vs. Dont know</h3>
-                        <div id="chart7" class="chart-container"></div>
-                        <p class="description"><strong>Description:</strong> This comparison isolates the less favorable responses to emphasize the portion of people who either dislike pineapple on pizza or are unsure.</p>
-                        <p class="misleading"><strong>Misleading:</strong> Misleading people with data at least in a situation like this can be easy or hard it just depends on the person. If the person takes the data at face value and does not do any of their own research it can be very easy to mislead them. However if someone looks a little bit more into it then it would be kinda hard to mislead them. Overall though I feel like the majority of people would be easy to mislead.
-</strong>
-                    </div>
+                    <div class="intro-box">A poll showing how people feel about pineapple on pizza.</div>
+                    <div class="chart-block"><h3>Chart 1: Overall Opinion</h3><div id="chart6" class="chart-container"></div><p class="description"><strong>Description:</strong> This graph shows that the majority of the people polled like pinapple on pizza but because of the scale it looks like a large majority liked pineapple when in reality it was split very close.</p></div>
+                    <div class="chart-block"><h3>Chart 2: Dislike vs. Dont know</h3><div id="chart7" class="chart-container"></div><p class="description"><strong>Description:</strong> This comparison isolates the less favorable responses to emphasize the portion of people who either dislike pineapple on pizza or are unsure.</p><p class="misleading"><strong>Misleading:</strong> Misleading people with data at least in a situation like this can be easy or hard it just depends on the person. If the person takes the data at face value and does not do any of their own research it can be very easy to mislead them. However if someone looks a little bit more into it then it would be kinda hard to mislead them. Overall though I feel like the majority of people would be easy to mislead.</p></div>
                 </div>
             </li>
-
-            
             <li class="assignment-item">
-    <button class="assignment-toggle-btn" onclick="togglePortfolio(4)">
-        Portfolio 4: Datawrapper
-        <span id="toggle-sub-4" class="assignment-subtitle">Click to expand ▼</span>
-    </button>
-
-    <div id="portfolio4-drawer" class="portfolio-four-content" style="display: none;">
-        <div class="intro-box">
-            <strong>Tutorial on Datawrapper:</strong> Creating quick and simple visualizations.
-        </div>
-
-       <div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20195401.png"
-         alt="Datawrapper screenshot 1"
-         style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        This screenshot is from a program called Datawrapper. To download Datawrapper simply look it up and download for free. After download is completed its time to upload your selected data set. You can choose what kind of data to upload like a google sheet, link, excel file, or CSV upload
-There is also free sample data sets to engage with. Once your data is uploaded click step 2 at the top.
-    </p>
-</div>
-
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20195632.png" alt="Datawrapper screenshot 2" style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        Then next steps sorts your table into a chart that looks similar to excel so anyone that uses this site would be able to do it with ease. You can use the easy to use settngs to incude or exclude data. Rename your data catagories or change data.
-    </p>
-</div>
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20200217.png" alt="Datawrapper screenshot 3"style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        For the sake of my data I excluded  older dates, transaction ID, and quantity. Once you finish this click the next step at the top (you can always go back and include/exclude data). We will see our chart on the next page.
-    </p>
-</div>
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20200559.png" alt="Datawrapper screenshot 4" style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        The website gives many options for graph style and shape. I chose a bar chart as I felt it would best represent my data. Right now the page shows all the settings you can change and my deafult graph it generated. In the next imgage im going to customize the chart.   </p>
-</div>
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20200652.png"alt="Datawrapper screenshot 5"style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        I labled the graph and organized it from the highest rating to the lowest rating.
-    </p>
-</div>
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20200748.png" alt="Datawrapper screenshot 6"style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-         I changed the color to a color I enjoy (they have many nice preset color options and options for colorblind people if needed). At this point make sure your graph has the correct data, the correct lables, orentation, and color pallete. The graph should be fully finised and ready to publish.
-    </p>
-<div class="chart-block">
-    <img src="assets/Screenshot%202026-11-17%20200840.png"
-         alt="Datawrapper screenshot 7"
-         style="width:100%;">
-    <p class="description" style="margin-top:10px;">
-        Click continue, it will now ask you several questions to describe the graph.
-        You can add as much or as little information as needed. Click the final step
-        at the top, then publish or download the graph.
-    </p>
-</div>
-
-<div class="chart-block">
-    <p class="description">
-        <a href="https://youtu.be/LbDTKOjdg3w?si=H2V6M61qx1AF7mnp"
-           target="_blank"
-           rel="noopener noreferrer">
-            Watch the similar Datawrapper tutorial
-        </a>
-    </p>
-
-    <p class="description">
-        This tutorial is similar to mine. His data and tutorial are based on teaching
-        material. He aims to show that creating clear, high-quality graphics can be
-        simple enough for teachers who may not be tech-savvy. My data came from a
-        restaurant review list.
-    </p>
-
-    <p class="description">
-        He demonstrates a chart in the video, while my tutorial focuses on the
-        bar graph because it clearly represents the data. His tutorial uses an older
-        Datawrapper interface, but it is not outdated.
-    </p>
-</div>
-   </p>
-</div>
-    </div>
-</li>
-
+                <button class="assignment-toggle-btn" onclick="togglePortfolio(4)">Portfolio 4: Datawrapper<span id="toggle-sub-4" class="assignment-subtitle">Click to expand ▼</span></button>
+                <div id="portfolio4-drawer" class="portfolio-four-content" style="display: none;">
+                    <div class="intro-box"><strong>Tutorial on Datawrapper:</strong> Creating quick and simple visualizations.</div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20195401.png" alt="Datawrapper screenshot 1" style="width:100%;"><p class="description" style="margin-top:10px;">This screenshot is from a program called Datawrapper. To download Datawrapper simply look it up and download for free. After download is completed its time to upload your selected data set. You can choose what kind of data to upload like a google sheet, link, excel file, or CSV upload. There is also free sample data sets to engage with. Once your data is uploaded click step 2 at the top.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20195632.png" alt="Datawrapper screenshot 2" style="width:100%;"><p class="description" style="margin-top:10px;">Then next steps sorts your table into a chart that looks similar to excel so anyone that uses this site would be able to do it with ease. You can use the easy to use settngs to incude or exclude data. Rename your data catagories or change data.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20200217.png" alt="Datawrapper screenshot 3" style="width:100%;"><p class="description" style="margin-top:10px;">For the sake of my data I excluded older dates, transaction ID, and quantity. Once you finish this click the next step at the top (you can always go back and include/exclude data). We will see our chart on the next page.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20200559.png" alt="Datawrapper screenshot 4" style="width:100%;"><p class="description" style="margin-top:10px;">The website gives many options for graph style and shape. I chose a bar chart as I felt it would best represent my data. Right now the page shows all the settings you can change and my deafult graph it generated. In the next imgage im going to customize the chart.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20200652.png" alt="Datawrapper screenshot 5" style="width:100%;"><p class="description" style="margin-top:10px;">I labled the graph and organized it from the highest rating to the lowest rating.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20200748.png" alt="Datawrapper screenshot 6" style="width:100%;"><p class="description" style="margin-top:10px;">I changed the color to a color I enjoy (they have many nice preset color options and options for colorblind people if needed). At this point make sure your graph has the correct data, the correct lables, orentation, and color pallete. The graph should be fully finised and ready to publish.</p></div>
+                    <div class="chart-block"><img src="assets/Screenshot%202026-11-17%20200840.png" alt="Datawrapper screenshot 7" style="width:100%;"><p class="description" style="margin-top:10px;">Click continue, it will now ask you several questions to describe the graph. You can add as much or as little information as needed. Click the final step at the top, then publish or download the graph.</p></div>
+                    <div class="chart-block"><p class="description"><a href="https://youtu.be/LbDTKOjdg3w?si=H2V6M61qx1AF7mnp" target="_blank" rel="noopener noreferrer">Watch the similar Datawrapper tutorial</a></p><p class="description">This tutorial is similar to mine. His data and tutorial are based on teaching material. He aims to show that creating clear, high-quality graphics can be simple enough for teachers who may not be tech-savvy. My data came from a restaurant review list.</p><p class="description">He demonstrates a chart in the video, while my tutorial focuses on the bar graph because it clearly represents the data. His tutorial uses an older Datawrapper interface, but it is not outdated.</p></div>
+                </div>
+            </li>
             <li class="assignment-item">
-                <button class="assignment-toggle-btn" onclick="togglePortfolio(5)">
-                    Final project
-                    <span id="toggle-sub-5" class="assignment-subtitle">Click to expand ▼</span>
-                </button>
+                <button class="assignment-toggle-btn" onclick="togglePortfolio(5)">Final project<span id="toggle-sub-5" class="assignment-subtitle">Click to expand ▼</span></button>
                 <div id="portfolio5-drawer" class="portfolio-five-content" style="display: none;">
-                    <div class="intro-box">
-                        Monthly and annual profit projections for different sales scenarios.
-                    </div>
-                    <div class="chart-block">
-                        <h3>Current vs. Projected Monthly Profit</h3>
-                        <div id="chart8" class="chart-container"></div>
-                    </div>
-                    <div class="chart-block">
-                        <h3>Annual Profit Under Different Sales Scenarios</h3>
-                        <div id="chart9" class="chart-container"></div>
-                    </div>
+                    <div class="intro-box">Monthly and annual profit projections for different sales scenarios.</div>
+                    <div class="chart-block"><h3>Current vs. Projected Monthly Profit</h3><div id="chart8" class="chart-container"></div></div>
+                    <div class="chart-block"><h3>Annual Profit Under Different Sales Scenarios</h3><div id="chart9" class="chart-container"></div></div>
+                    <div class="chart-block"><h3>Sources of Additional Annual Revenue</h3><div id="chart10" class="chart-container"></div><p class="description">Annual revenue contributions from increased daily sales and monthly events.</p></div>
                 </div>
             </li>
-
         </ul>
-
-        <footer style="margin-top: 50px; font-size: 0.8em; color: #777; border-top: 1px solid #ccc; padding-top: 10px;">
-            <p>Portfolio template designed by me. Dataset sourced from Kaggle and The New York Times.</p>
-        </footer>
+        <footer style="margin-top: 50px; font-size: 0.8em; color: #777; border-top: 1px solid #ccc; padding-top: 10px;"><p>Portfolio template designed by me. Dataset sourced from Kaggle and The New York Times.</p></footer>
     </div>
-
     <script>
         const penguinDataset = [
-            {"species": "Adelie", "bill_length_mm": 39.1, "bill_depth_mm": 18.7},
-            {"species": "Adelie", "bill_length_mm": 39.5, "bill_depth_mm": 17.4},
-            {"species": "Adelie", "bill_length_mm": 40.3, "bill_depth_mm": 18.0},
-            {"species": "Adelie", "bill_length_mm": 36.7, "bill_depth_mm": 19.3},
-            {"species": "Adelie", "bill_length_mm": 39.3, "bill_depth_mm": 20.6},
-            {"species": "Adelie", "bill_length_mm": 38.9, "bill_depth_mm": 17.8},
-            {"species": "Adelie", "bill_length_mm": 39.2, "bill_depth_mm": 19.6},
-            {"species": "Adelie", "bill_length_mm": 41.1, "bill_depth_mm": 17.6},
-            {"species": "Chinstrap", "bill_length_mm": 46.5, "bill_depth_mm": 17.9},
-            {"species": "Chinstrap", "bill_length_mm": 50.0, "bill_depth_mm": 19.5},
-            {"species": "Chinstrap", "bill_length_mm": 51.3, "bill_depth_mm": 19.2},
-            {"species": "Chinstrap", "bill_length_mm": 45.4, "bill_depth_mm": 18.7},
-            {"species": "Chinstrap", "bill_length_mm": 52.8, "bill_depth_mm": 20.0},
-            {"species": "Chinstrap", "bill_length_mm": 46.6, "bill_depth_mm": 17.8},
-            {"species": "Chinstrap", "bill_length_mm": 51.7, "bill_depth_mm": 20.3},
-            {"species": "Gentoo", "bill_length_mm": 46.1, "bill_depth_mm": 13.2},
-            {"species": "Gentoo", "bill_length_mm": 50.0, "bill_depth_mm": 16.3},
-            {"species": "Gentoo", "bill_length_mm": 48.7, "bill_depth_mm": 14.1},
-            {"species": "Gentoo", "bill_length_mm": 50.0, "bill_depth_mm": 15.2},
-            {"species": "Gentoo", "bill_length_mm": 47.6, "bill_depth_mm": 14.5},
-            {"species": "Gentoo", "bill_length_mm": 46.5, "bill_depth_mm": 13.5},
-            {"species": "Gentoo", "bill_length_mm": 49.6, "bill_depth_mm": 14.1}
+            {"species":"Adelie","bill_length_mm":39.1,"bill_depth_mm":18.7},{"species":"Adelie","bill_length_mm":39.5,"bill_depth_mm":17.4},{"species":"Adelie","bill_length_mm":40.3,"bill_depth_mm":18.0},{"species":"Adelie","bill_length_mm":36.7,"bill_depth_mm":19.3},{"species":"Adelie","bill_length_mm":39.3,"bill_depth_mm":20.6},{"species":"Adelie","bill_length_mm":38.9,"bill_depth_mm":17.8},{"species":"Adelie","bill_length_mm":39.2,"bill_depth_mm":19.6},{"species":"Adelie","bill_length_mm":41.1,"bill_depth_mm":17.6},
+            {"species":"Chinstrap","bill_length_mm":46.5,"bill_depth_mm":17.9},{"species":"Chinstrap","bill_length_mm":50.0,"bill_depth_mm":19.5},{"species":"Chinstrap","bill_length_mm":51.3,"bill_depth_mm":19.2},{"species":"Chinstrap","bill_length_mm":45.4,"bill_depth_mm":18.7},{"species":"Chinstrap","bill_length_mm":52.8,"bill_depth_mm":20.0},{"species":"Chinstrap","bill_length_mm":46.6,"bill_depth_mm":17.8},{"species":"Chinstrap","bill_length_mm":51.7,"bill_depth_mm":20.3},
+            {"species":"Gentoo","bill_length_mm":46.1,"bill_depth_mm":13.2},{"species":"Gentoo","bill_length_mm":50.0,"bill_depth_mm":16.3},{"species":"Gentoo","bill_length_mm":48.7,"bill_depth_mm":14.1},{"species":"Gentoo","bill_length_mm":50.0,"bill_depth_mm":15.2},{"species":"Gentoo","bill_length_mm":47.6,"bill_depth_mm":14.5},{"species":"Gentoo","bill_length_mm":46.5,"bill_depth_mm":13.5},{"species":"Gentoo","bill_length_mm":49.6,"bill_depth_mm":14.1}
         ];
-
         const careerDataset = [
-            {"candidate": "Donald Trump", "start": 18, "end": 22, "category": "College"},
-            {"candidate": "Donald Trump", "start": 22, "end": 70, "category": "Private sector"},
-            {"candidate": "Donald Trump", "start": 70, "end": 74, "category": "Federal government"},
-            {"candidate": "Donald Trump", "start": 74, "end": 78, "category": "Candidate for federal office"},
-            {"candidate": "JD Vance", "start": 18, "end": 19, "category": "College"},
-            {"candidate": "JD Vance", "start": 19, "end": 23, "category": "Military"},
-            {"candidate": "JD Vance", "start": 23, "end": 27, "category": "College"},
-            {"candidate": "JD Vance", "start": 27, "end": 38, "category": "Private sector"},
-            {"candidate": "JD Vance", "start": 38, "end": 40, "category": "Candidate for federal office"},
-            {"candidate": "Kamala Harris", "start": 18, "end": 25, "category": "College"},
-            {"candidate": "Kamala Harris", "start": 25, "end": 52, "category": "Public service or politics"},
-            {"candidate": "Kamala Harris", "start": 52, "end": 56, "category": "Federal government"},
-            {"candidate": "Kamala Harris", "start": 56, "end": 60, "category": "Federal government"},
-            {"candidate": "Tim Walz", "start": 18, "end": 25, "category": "Military"},
-            {"candidate": "Tim Walz", "start": 25, "end": 42, "category": "Public service or politics"},
-            {"candidate": "Tim Walz", "start": 42, "end": 54, "category": "Federal government"},
-            {"candidate": "Tim Walz", "start": 54, "end": 60, "category": "Public service or politics"}
+            {"candidate":"Donald Trump","start":18,"end":22,"category":"College"},{"candidate":"Donald Trump","start":22,"end":70,"category":"Private sector"},{"candidate":"Donald Trump","start":70,"end":74,"category":"Federal government"},{"candidate":"Donald Trump","start":74,"end":78,"category":"Candidate for federal office"},{"candidate":"JD Vance","start":18,"end":19,"category":"College"},{"candidate":"JD Vance","start":19,"end":23,"category":"Military"},{"candidate":"JD Vance","start":23,"end":27,"category":"College"},{"candidate":"JD Vance","start":27,"end":38,"category":"Private sector"},{"candidate":"JD Vance","start":38,"end":40,"category":"Candidate for federal office"},{"candidate":"Kamala Harris","start":18,"end":25,"category":"College"},{"candidate":"Kamala Harris","start":25,"end":52,"category":"Public service or politics"},{"candidate":"Kamala Harris","start":52,"end":56,"category":"Federal government"},{"candidate":"Kamala Harris","start":56,"end":60,"category":"Federal government"},{"candidate":"Tim Walz","start":18,"end":25,"category":"Military"},{"candidate":"Tim Walz","start":25,"end":42,"category":"Public service or politics"},{"candidate":"Tim Walz","start":42,"end":54,"category":"Federal government"},{"candidate":"Tim Walz","start":54,"end":60,"category":"Public service or politics"}
         ];
-
-        const pineappleOverall = [
-            {"Response": "Like", "Percentage": 53},
-            {"Response": "Dislike", "Percentage": 41},
-            {"Response": "Don't know", "Percentage": 6}
-        ];
-
-        const pineappleNegative = [
-            {"Response": "Dislike", "Percentage": 41},
-            {"Response": "Don't know", "Percentage": 6}
-        ];
-
-        const spec1 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "data": {"values": penguinDataset},
-          "width": 550,
-          "height": 400,
-          "mark": {"type": "point", "tooltip": true, "size": 100},
-          "encoding": {
-            "x": {"field": "bill_length_mm", "type": "quantitative", "title": "Culmen Length (mm)"},
-            "y": {"field": "bill_depth_mm", "type": "quantitative", "title": "Culmen Depth (mm)"},
-            "color": {"field": "species", "type": "nominal", "title": "Species"}
-          }
-        };
-
-        const spec2 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "data": {"values": penguinDataset},
-          "facet": {"field": "species", "type": "nominal", "title": "Species Breakout"},
-          "spec": {
-            "width": 200,
-            "height": 200,
-            "params": [{"name": "grid", "select": "interval", "bind": "scales"}],
-            "mark": {"type": "circle", "size": 100, "tooltip": true},
-            "encoding": {
-              "x": {"field": "bill_length_mm", "type": "quantitative", "scale": {"zero": false}, "title": "Length (mm)"},
-              "y": {"field": "bill_depth_mm", "type": "quantitative", "scale": {"zero": false}, "title": "Depth (mm)"},
-              "color": {"field": "species", "type": "nominal", "legend": null}
-            }
-          }
-        };
-
-        const spec3 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "data": {"values": penguinDataset},
-          "width": 550,
-          "height": 400,
-          "mark": {"type": "tick", "size": 50, "thickness": 3, "tooltip": true},
-          "encoding": {
-            "x": {"field": "species", "type": "nominal", "title": "Species Group"},
-            "y": {"field": "bill_depth_mm", "type": "quantitative", "title": "Culmen Depth (mm)"},
-            "color": {"field": "bill_length_mm", "type": "quantitative", "scale": {"scheme": "viridis"}, "title": "Culmen Length (mm)"}
-          }
-        };
-
-        const spec4 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "data": {"values": penguinDataset},
-          "width": 550,
-          "height": 400,
-          "mark": {"type": "bar", "tooltip": true},
-          "encoding": {
-            "x": {"field": "species", "type": "nominal", "title": "Species"},
-            "y": {"aggregate": "mean", "field": "bill_depth_mm", "type": "quantitative", "title": "Average Culmen Depth (mm)"},
-            "color": {"field": "species", "type": "nominal", "legend": null}
-          }
-        };
-
-        const spec5 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "title": {
-            "text": "Trump-Vance and Harris-Walz Career Timelines",
-            "subtitle": "Career Progression of the 2024 Presidential Candidates",
-            "anchor": "start",
-            "fontSize": 18,
-            "font": "Georgia, serif",
-            "fontWeight": "bold",
-            "offset": 15
-          },
-          "width": 560,
-          "height": 350,
-          "background": "white",
-          "padding": 20,
-          "data": {"values": careerDataset},
-          "encoding": {
-            "y": {
-              "field": "candidate",
-              "type": "nominal",
-              "title": null,
-              "axis": {
-                "labelAngle": 0,
-                "labelFontSize": 13,
-                "labelFontWeight": "bold",
-                "labelPadding": 12,
-                "grid": false,
-                "ticks": false,
-                "domain": false
-              },
-              "scale": {"paddingInner": 0.3}
-            },
-            "x": {
-              "field": "start",
-              "type": "quantitative",
-              "title": "Age",
-              "scale": {"domain": [18, 75]},
-              "axis": {
-                "values": [18, 25, 35, 45, 55, 65, 75],
-                "format": "d",
-                "titlePadding": 10,
-                "gridColor": "#e5e5e5",
-                "domain": false,
-                "ticks": false
-              }
-            },
-            "x2": {"field": "end"},
-            "color": {
-              "field": "category",
-              "type": "nominal",
-              "title": null,
-              "scale": {
-                "domain": ["College", "Private sector", "Federal government", "Military", "Public service or politics", "Candidate for federal office"],
-                "range": ["#e3fcfc", "#c2f1f2", "#a6e2e3", "#68b1b3", "#38888a", "#185152"]
-              },
-              "legend": {"orient": "top", "columns": 3, "labelFontSize": 11, "symbolType": "square", "symbolSize": 400, "offset": 20}
-            },
-            "tooltip": [
-              {"field": "candidate", "title": "Candidate"},
-              {"field": "category", "title": "Sector"},
-              {"field": "start", "title": "From Age"},
-              {"field": "end", "title": "To Age"}
-            ]
-          },
-          "layer": [{"mark": {"type": "bar", "stroke": "white", "strokeWidth": 1.5}}],
-          "config": {"view": {"stroke": null}}
-        };
-
-        const spec6 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "title": "Most People Love pineapple on pizza!",
-          "width": 420,
-          "height": 300,
-          "data": {"values": pineappleOverall},
-          "mark": {"type": "bar", "color": "#4C9F70"},
-          "encoding": {
-            "x": {"field": "Response", "type": "nominal", "axis": {"title": "Opinion"}},
-            "y": {"field": "Percentage", "type": "quantitative", "scale": {"domain": [50, 60], "zero": false}, "axis": {"title": "Percentage (%)", "tickCount": 6}},
-            "tooltip": [{"field": "Response"}, {"field": "Percentage", "type": "quantitative"}]
-          }
-        };
-
-        const spec7 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "title": "Pineapple on pizza is hated by the minority!",
-          "width": 420,
-          "height": 300,
-          "data": {"values": pineappleNegative},
-          "mark": {"type": "bar", "color": "#D9534F"},
-          "encoding": {
-            "x": {"field": "Response", "type": "nominal", "axis": {"title": "Opinion"}},
-            "y": {"field": "Percentage", "type": "quantitative", "scale": {"domain": [0, 45]}, "axis": {"title": "Percentage (%)", "tickCount": 6}},
-            "tooltip": [{"field": "Response"}, {"field": "Percentage", "type": "quantitative"}]
-          }
-        };
-
+        const pineappleOverall = [{"Response":"Like","Percentage":53},{"Response":"Dislike","Percentage":41},{"Response":"Don't know","Percentage":6}];
+        const pineappleNegative = [{"Response":"Dislike","Percentage":41},{"Response":"Don't know","Percentage":6}];
+        const spec1 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","data":{"values":penguinDataset},"width":550,"height":400,"mark":{"type":"point","tooltip":true,"size":100},"encoding":{"x":{"field":"bill_length_mm","type":"quantitative","title":"Culmen Length (mm)"},"y":{"field":"bill_depth_mm","type":"quantitative","title":"Culmen Depth (mm)"},"color":{"field":"species","type":"nominal","title":"Species"}}};
+        const spec2 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","data":{"values":penguinDataset},"facet":{"field":"species","type":"nominal","title":"Species Breakout"},"spec":{"width":200,"height":200,"params":[{"name":"grid","select":"interval","bind":"scales"}],"mark":{"type":"circle","size":100,"tooltip":true},"encoding":{"x":{"field":"bill_length_mm","type":"quantitative","scale":{"zero":false},"title":"Length (mm)"},"y":{"field":"bill_depth_mm","type":"quantitative","scale":{"zero":false},"title":"Depth (mm)"},"color":{"field":"species","type":"nominal","legend":null}}}};
+        const spec3 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","data":{"values":penguinDataset},"width":550,"height":400,"mark":{"type":"tick","size":50,"thickness":3,"tooltip":true},"encoding":{"x":{"field":"species","type":"nominal","title":"Species Group"},"y":{"field":"bill_depth_mm","type":"quantitative","title":"Culmen Depth (mm)"},"color":{"field":"bill_length_mm","type":"quantitative","scale":{"scheme":"viridis"},"title":"Culmen Length (mm)"}}};
+        const spec4 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","data":{"values":penguinDataset},"width":550,"height":400,"mark":{"type":"bar","tooltip":true},"encoding":{"x":{"field":"species","type":"nominal","title":"Species"},"y":{"aggregate":"mean","field":"bill_depth_mm","type":"quantitative","title":"Average Culmen Depth (mm)"},"color":{"field":"species","type":"nominal","legend":null}}};
+        const spec5 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","title":{"text":"Trump-Vance and Harris-Walz Career Timelines","subtitle":"Career Progression of the 2024 Presidential Candidates","anchor":"start","fontSize":18,"font":"Georgia, serif","fontWeight":"bold","offset":15},"width":560,"height":350,"background":"white","padding":20,"data":{"values":careerDataset},"encoding":{"y":{"field":"candidate","type":"nominal","title":null,"axis":{"labelAngle":0,"labelFontSize":13,"labelFontWeight":"bold","labelPadding":12,"grid":false,"ticks":false,"domain":false},"scale":{"paddingInner":0.3}},"x":{"field":"start","type":"quantitative","title":"Age","scale":{"domain":[18,75]},"axis":{"values":[18,25,35,45,55,65,75],"format":"d","titlePadding":10,"gridColor":"#e5e5e5","domain":false,"ticks":false}},"x2":{"field":"end"},"color":{"field":"category","type":"nominal","title":null,"scale":{"domain":["College","Private sector","Federal government","Military","Public service or politics","Candidate for federal office"],"range":["#e3fcfc","#c2f1f2","#a6e2e3","#68b1b3","#38888a","#185152"]},"legend":{"orient":"top","columns":3,"labelFontSize":11,"symbolType":"square","symbolSize":400,"offset":20}},"tooltip":[{"field":"candidate","title":"Candidate"},{"field":"category","title":"Sector"},{"field":"start","title":"From Age"},{"field":"end","title":"To Age"}]},"layer":[{"mark":{"type":"bar","stroke":"white","strokeWidth":1.5}}],"config":{"view":{"stroke":null}}};
+        const spec6 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","title":"Most People Love pineapple on pizza!","width":420,"height":300,"data":{"values":pineappleOverall},"mark":{"type":"bar","color":"#4C9F70"},"encoding":{"x":{"field":"Response","type":"nominal","axis":{"title":"Opinion"}},"y":{"field":"Percentage","type":"quantitative","scale":{"domain":[50,60],"zero":false},"axis":{"title":"Percentage (%)","tickCount":6}},"tooltip":[{"field":"Response"},{"field":"Percentage","type":"quantitative"}]}};
+        const spec7 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","title":"Pineapple on pizza is hated by the minority!","width":420,"height":300,"data":{"values":pineappleNegative},"mark":{"type":"bar","color":"#D9534F"},"encoding":{"x":{"field":"Response","type":"nominal","axis":{"title":"Opinion"}},"y":{"field":"Percentage","type":"quantitative","scale":{"domain":[0,45]},"axis":{"title":"Percentage (%)","tickCount":6}},"tooltip":[{"field":"Response"},{"field":"Percentage","type":"quantitative"}]}};
         const monthlyProfitData = [
-            {"month":"Jan","type":"Current","profit":868}, {"month":"Jan","type":"Projected","profit":6918},
-            {"month":"Feb","type":"Current","profit":-1532}, {"month":"Feb","type":"Projected","profit":4068},
-            {"month":"Mar","type":"Current","profit":-532}, {"month":"Mar","type":"Projected","profit":5518},
-            {"month":"Apr","type":"Current","profit":1468}, {"month":"Apr","type":"Projected","profit":7368},
-            {"month":"May","type":"Current","profit":-882}, {"month":"May","type":"Projected","profit":5168},
-            {"month":"Jun","type":"Current","profit":418}, {"month":"Jun","type":"Projected","profit":6318},
-            {"month":"Jul","type":"Current","profit":2468}, {"month":"Jul","type":"Projected","profit":8518},
-            {"month":"Aug","type":"Current","profit":5468}, {"month":"Aug","type":"Projected","profit":11518},
-            {"month":"Sep","type":"Current","profit":3468}, {"month":"Sep","type":"Projected","profit":9368},
-            {"month":"Oct","type":"Current","profit":-1282}, {"month":"Oct","type":"Projected","profit":4768},
-            {"month":"Nov","type":"Current","profit":768}, {"month":"Nov","type":"Projected","profit":6668},
-            {"month":"Dec","type":"Projected","profit":6050}
+            {"month":"Jan","type":"Current","profit":868},{"month":"Jan","type":"Projected","profit":6918},{"month":"Feb","type":"Current","profit":-1532},{"month":"Feb","type":"Projected","profit":4068},{"month":"Mar","type":"Current","profit":-532},{"month":"Mar","type":"Projected","profit":5518},{"month":"Apr","type":"Current","profit":1468},{"month":"Apr","type":"Projected","profit":7368},{"month":"May","type":"Current","profit":-882},{"month":"May","type":"Projected","profit":5168},{"month":"Jun","type":"Current","profit":418},{"month":"Jun","type":"Projected","profit":6318},{"month":"Jul","type":"Current","profit":2468},{"month":"Jul","type":"Projected","profit":8518},{"month":"Aug","type":"Current","profit":5468},{"month":"Aug","type":"Projected","profit":11518},{"month":"Sep","type":"Current","profit":3468},{"month":"Sep","type":"Projected","profit":9368},{"month":"Oct","type":"Current","profit":-1282},{"month":"Oct","type":"Projected","profit":4768},{"month":"Nov","type":"Current","profit":768},{"month":"Nov","type":"Projected","profit":6668},{"month":"Dec","type":"Projected","profit":6050}
         ];
-
-        const spec8 = {
+        const spec8 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","title":{"text":"Current vs. Projected Monthly Profit","subtitle":"Based on $150 additional daily sales and $1,400 monthly event revenue"},"data":{"values":monthlyProfitData},"mark":{"type":"bar","cornerRadiusTopLeft":4,"cornerRadiusTopRight":4},"encoding":{"x":{"field":"month","type":"ordinal","sort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"title":"Month"},"xOffset":{"field":"type"},"y":{"field":"profit","type":"quantitative","title":"Profit / Loss ($)","axis":{"format":"$,.0f"}},"color":{"field":"type","type":"nominal","scale":{"domain":["Current","Projected"],"range":["#64748b","#20a675"]},"title":"Scenario"},"tooltip":[{"field":"month","title":"Month"},{"field":"type","title":"Scenario"},{"field":"profit","title":"Profit","format":"$,.2f"}]},"width":650,"height":350};
+        const annualProfitData = [{"scenario":"Current","profit":10698},{"scenario":"+$50 / day","profit":45748},{"scenario":"+$100 / day","profit":63998},{"scenario":"+$150 / day","profit":82248}];
+        const spec9 = {"$schema":"https://vega.github.io/schema/vega-lite/v5.json","title":{"text":"Annual Profit Under Different Sales Scenarios","subtitle":"Comparing possible improvements in daily sales"},"data":{"values":annualProfitData},"mark":{"type":"bar","cornerRadiusTopLeft":6,"cornerRadiusTopRight":6},"encoding":{"x":{"field":"scenario","type":"ordinal","title":"Daily Sales Improvement","axis":{"labelAngle":0}},"y":{"field":"profit","type":"quantitative","title":"Projected Annual Profit ($)","axis":{"format":"$,.0f"}},"color":{"field":"scenario","type":"nominal","scale":{"domain":["Current","+$50 / day","+$100 / day","+$150 / day"],"range":["#64748b","#93c5fd","#3b82f6","#20a675"]},"legend":null},"tooltip":[{"field":"scenario","title":"Scenario"},{"field":"profit","title":"Annual Profit","format":"$,.2f"}]},"width":600,"height":350};
+        const spec10 = {
           "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "title": {
-            "text": "Current vs. Projected Monthly Profit",
-            "subtitle": "Based on $150 additional daily sales and $1,400 monthly event revenue"
-          },
-          "data": {"values": monthlyProfitData},
-          "mark": {"type": "bar", "cornerRadiusTopLeft": 4, "cornerRadiusTopRight": 4},
+          "title": {"text": "Sources of Additional Annual Revenue", "subtitle": "Based on the restaurant's proposed sales improvements"},
+          "data": {"values": [{"source": "Daily Sales Increases", "amount": 54750}, {"source": "Monthly Events", "amount": 16800}]},
+          "mark": {"type": "arc", "outerRadius": 140, "stroke": "white", "strokeWidth": 2},
           "encoding": {
-            "x": {"field": "month", "type": "ordinal", "sort": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], "title": "Month"},
-            "xOffset": {"field": "type"},
-            "y": {"field": "profit", "type": "quantitative", "title": "Profit / Loss ($)", "axis": {"format": "$,.0f"}},
-            "color": {"field": "type", "type": "nominal", "scale": {"domain": ["Current","Projected"], "range": ["#64748b","#20a675"]}, "title": "Scenario"},
-            "tooltip": [{"field":"month","title":"Month"}, {"field":"type","title":"Scenario"}, {"field":"profit","title":"Profit","format":"$,.2f"}]
+            "theta": {"field": "amount", "type": "quantitative", "stack": true},
+            "color": {"field": "source", "type": "nominal", "scale": {"domain": ["Daily Sales Increases", "Monthly Events"], "range": ["#20a675", "#60a5fa"]}, "title": "Revenue Source"},
+            "tooltip": [{"field": "source", "title": "Source"}, {"field": "amount", "title": "Additional Revenue", "format": "$,.0f"}]
           },
-          "width": 650,
-          "height": 350
+          "view": {"stroke": null}, "width": 450, "height": 400
         };
-
-        const annualProfitData = [
-            {"scenario":"Current","profit":10698},
-            {"scenario":"+$50 / day","profit":45748},
-            {"scenario":"+$100 / day","profit":63998},
-            {"scenario":"+$150 / day","profit":82248}
-        ];
-
-        const spec9 = {
-          "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-          "title": {
-            "text": "Annual Profit Under Different Sales Scenarios",
-            "subtitle": "Comparing possible improvements in daily sales"
-          },
-          "data": {"values": annualProfitData},
-          "mark": {"type": "bar", "cornerRadiusTopLeft": 6, "cornerRadiusTopRight": 6},
-          "encoding": {
-            "x": {"field": "scenario", "type": "ordinal", "title": "Daily Sales Improvement", "axis": {"labelAngle": 0}},
-            "y": {"field": "profit", "type": "quantitative", "title": "Projected Annual Profit ($)", "axis": {"format": "$,.0f"}},
-            "color": {"field": "scenario", "type": "nominal", "scale": {"domain": ["Current","+$50 / day","+$100 / day","+$150 / day"], "range": ["#64748b","#93c5fd","#3b82f6","#20a675"]}, "legend": null},
-            "tooltip": [{"field":"scenario","title":"Scenario"}, {"field":"profit","title":"Annual Profit","format":"$,.2f"}]
-          },
-          "width": 600,
-          "height": 350
-        };
-
         function renderCharts() {
-          vegaEmbed('#chart1', spec1, {"actions": false});
-          vegaEmbed('#chart2', spec2, {"actions": false});
-          vegaEmbed('#chart3', spec3, {"actions": false});
-          vegaEmbed('#chart4', spec4, {"actions": false});
-          vegaEmbed('#chart5', spec5, {"actions": false});
-          vegaEmbed('#chart6', spec6, {"actions": false});
-          vegaEmbed('#chart7', spec7, {"actions": false});
-          vegaEmbed('#chart8', spec8, {"actions": false});
-          vegaEmbed('#chart9', spec9, {"actions": false});
+          vegaEmbed('#chart1', spec1, {"actions": false}); vegaEmbed('#chart2', spec2, {"actions": false});
+          vegaEmbed('#chart3', spec3, {"actions": false}); vegaEmbed('#chart4', spec4, {"actions": false});
+          vegaEmbed('#chart5', spec5, {"actions": false}); vegaEmbed('#chart6', spec6, {"actions": false});
+          vegaEmbed('#chart7', spec7, {"actions": false}); vegaEmbed('#chart8', spec8, {"actions": false});
+          vegaEmbed('#chart9', spec9, {"actions": false}); vegaEmbed('#chart10', spec10, {"actions": false});
         }
-
         renderCharts();
-
         function togglePortfolio(portfolio) {
-            const drawers = {
-                1: document.getElementById("portfolio1-drawer"),
-                2: document.getElementById("portfolio2-drawer"),
-                3: document.getElementById("portfolio3-drawer"),
-                4: document.getElementById("portfolio4-drawer"),
-                5: document.getElementById("portfolio5-drawer")
-            };
-            const labels = {
-                1: document.getElementById("toggle-sub-1"),
-                2: document.getElementById("toggle-sub-2"),
-                3: document.getElementById("toggle-sub-3"),
-                4: document.getElementById("toggle-sub-4"),
-                5: document.getElementById("toggle-sub-5")
-            };
-
+            const drawers = {1: document.getElementById("portfolio1-drawer"), 2: document.getElementById("portfolio2-drawer"), 3: document.getElementById("portfolio3-drawer"), 4: document.getElementById("portfolio4-drawer"), 5: document.getElementById("portfolio5-drawer")};
+            const labels = {1: document.getElementById("toggle-sub-1"), 2: document.getElementById("toggle-sub-2"), 3: document.getElementById("toggle-sub-3"), 4: document.getElementById("toggle-sub-4"), 5: document.getElementById("toggle-sub-5")};
             const isOpen = drawers[portfolio].style.display !== "none";
-
-            Object.keys(drawers).forEach((key) => {
-                drawers[key].style.display = "none";
-                labels[key].innerText = "Click to expand ▼";
-            });
-
-            if (!isOpen) {
-                drawers[portfolio].style.display = "block";
-                labels[portfolio].innerText = "Click to collapse ▲";
-            }
+            Object.keys(drawers).forEach((key) => { drawers[key].style.display = "none"; labels[key].innerText = "Click to expand ▼"; });
+            if (!isOpen) { drawers[portfolio].style.display = "block"; labels[portfolio].innerText = "Click to collapse ▲"; }
         }
     </script>
 </body>
